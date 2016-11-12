@@ -5,3 +5,6 @@
 # Infos BDD : Dev
 * username : **admin**
 * password : **talented!123**
+
+# Accès serveur : 
+    eb ssh Sample-env
