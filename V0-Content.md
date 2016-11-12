@@ -3,9 +3,9 @@
 ## Features included in V0
 
 1. Inscription Talent
-* Etat civil
-* Skills / Taux horaires
-* Disponibilité
+Etat civil
+Skills / Taux horaires
+Disponibilité
 
 1. Dashboard Talent
 1. Dashboard Caller
@@ -18,3 +18,8 @@
 * Evaluation
 
 1. Messagerie
+
+## Infos utiles
+Evaluation pour chaque job => Moyennes par Skill
+Un utilisateur par défaut est un Caller
+Estimation auto par l'appli si plus long. => Si plus court, pas d'ajustement
