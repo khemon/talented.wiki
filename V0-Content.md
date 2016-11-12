@@ -1,21 +1,22 @@
-Welcome to the **go_to_work** wiki!
+# Welcome to the **go_to_work** wiki!
 
-# Features included
+## Features included
 
-* Inscription Talent
-1. Etat civil
-1. Skills - Taux horaires
-1. Disponibilité
+1. Inscription Talent
 
-* Dashboard Talent
-* Dashboard Caller
+* Etat civil
+* Skills / Taux horaires
+* Disponibilité
 
-* Call details
-1. CRUD demande
-1. Quick assign (Match personnes avec demande)
-1. Auto assign (Valide personnes avec demande)
+1. Dashboard Talent
+1. Dashboard Caller
 
-* Ratings
-Evaluation
+1. Call details
+* CRUD demande
+* Quick assign (Match personnes avec demande)
+* Auto assign (Valide personnes avec demande)
 
-* Messagerie
+1. Ratings
+* Evaluation
+
+1. Messagerie
