@@ -1,6 +1,6 @@
 # Welcome to the **go_to_work** wiki!
 
-## Features included
+## Features included in V0
 
 1. Inscription Talent
 * Etat civil
