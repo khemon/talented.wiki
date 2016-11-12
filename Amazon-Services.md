@@ -7,4 +7,7 @@
 * password : **talented!123**
 
 # Accès serveur : 
+    #Connexion au serveur linux
     eb ssh Sample-env
+    #Repertoire des sources
+    cd /var/www/html/talented_DEV
