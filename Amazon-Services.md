@@ -3,5 +3,5 @@
 * Url dev : http://sample-env.2m3tkdyiiy.us-west-2.elasticbeanstalk.com/talented_DEV/web/
 
 # Infos BDD : Dev
-username : **admin**
-password : **talented!123**
+* username : **admin**
+* password : **talented!123**
