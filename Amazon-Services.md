@@ -4,4 +4,4 @@
 
 # Infos BDD : Dev
 username : **admin**
-password : **admin**
+password : **talented!123**
