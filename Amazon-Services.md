@@ -1,6 +1,6 @@
 # AWS Management Console
-* https://us-west-2.console.aws.amazon.com/console/home?region=us-west-2#
-* Url dev : http://sample-env.2m3tkdyiiy.us-west-2.elasticbeanstalk.com/talented/web/
+* https://console.aws.amazon.com/elasticbeanstalk/home?region=us-east-1#
+* Url dev : http://sample-env.mjzcx3ctig.us-east-1.elasticbeanstalk.com/talented/web/
 
 # Infos BDD : Dev
 * username : **admin**
