@@ -55,6 +55,11 @@ Données référencées dans les fichiers de configuration :
             'dbname'   => '%database_name%',
             'user'     => '%database_user%',
             'password' => '%database_password%',
+            'charset'  => 'utf8mb4',
+            'default_table_options' => array(
+                'charset' => 'utf8mb4',
+                'collate' => 'utf8mb4_unicode_ci'
+            )
         ),
     ));
 
@@ -67,5 +72,9 @@ Données référencées dans les fichiers de configuration :
             dbname:   '%database_name%'
             user:     '%database_user%'
             password: '%database_password%'
+            charset:  utf8mb4
+            default_table_options:
+                charset: utf8mb4
+                collate: utf8mb4_unicode_ci
 
 Doc en ligne : https://symfony.com/doc/current/doctrine.html
