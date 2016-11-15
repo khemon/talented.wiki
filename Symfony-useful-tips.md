@@ -13,6 +13,9 @@ Les routes sont précisée en haut de chaque action des controlleurs, plusieurs 
 
 Ici l'URL <URL> (Exemple : localhost:8888/\<URL\>) appellera cette fonction inscriptionAction.
 Il y a des possibilités de configurer les routes pour récupérer les paramètres ou même utiliser des morceaux de l'url (via les placeholders {}) comme des paramètres.
+
+# Controller
 Toutes les fonctions d'un controller doivent retourner un objet *Response*.
+L'objet *Response* permet de configurer le type de données retournées par l'action du controller, HTML, JSON, etc...
 
 Doc en ligne : http://symfony.com/doc/current/routing.html
