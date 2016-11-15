@@ -20,4 +20,12 @@ Doc en ligne : http://symfony.com/doc/current/routing.html
 Toutes les fonctions d'un controller doivent retourner un objet *Response*.
 L'objet *Response* permet de configurer le type de données retournées par l'action du controller, HTML, JSON, etc...
 
+Il est possible d'accéder a des objets appellés *Services* depuis les controllers. Ces *Services* permettent d'effectuer de nombreuses actions simplement (envois de mails, configuration de templates, ORM, etc...). La syntaxe a utiliser pour instancier les services est la suivante : 
+
+    $templating = $this->get('templating');
+
+Depuis Unix, dans le répertoire du projet, la liste des services disponible s'obtient via la commande suivante 
+    
+    php bin/console debug:container
+
 Doc en ligne : http://symfony.com/doc/current/controller.html
