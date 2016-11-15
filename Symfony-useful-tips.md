@@ -1,6 +1,9 @@
 # Mode PROD / Mode DEV
 Pour basculer du mode PROD au mode DEV, il suffit d'inserer app_dev.php après la racine du site pour pouvoir changer de mode et avoir la barre de debug en bas de la page. (limité en local pour plus de sécurité)
 
+    http://localhost:8888/talented/web/             *Mode Prod*
+    http://localhost:8888/talented/web/app_dev.php/ *Mode Debug*
+
 # Routes
 Les routes sont précisée en haut de chaque action des controlleurs, plusieurs stratégies existent pour pouvoir mapper la fonction du Controller => L'Action avec l'URL saisie dans le navigateur
 
