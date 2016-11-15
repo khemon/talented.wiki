@@ -5,13 +5,13 @@ Pour basculer du mode PROD au mode DEV, il suffit d'inserer app_dev.php après l
 Les routes sont précisée en haut de chaque action des controlleurs, plusieurs stratégies existent pour pouvoir mapper la fonction du Controller => L'Action avec l'URL saisie dans le navigateur
 
     /**
-    * @Route("<URL>",name="<route_name>")
+    * @Route("<URL>",name="<route_name>/{routeVal}")
     */
-    function inscriptionAction()
+    function inscriptionAction($routeVal)
     {
     }
 
-Ici l'URL <URL> (Exemple : localhost:8888/\<URL\>) appellera cette fonction inscriptionAction.
+Ici l'URL <URL> (Exemple : localhost:8888/\<URL\>/15) appellera cette fonction inscriptionAction et le parametre routeVal est égal a 15.
 Il y a des possibilités de configurer les routes pour récupérer les paramètres ou même utiliser des morceaux de l'url (via les placeholders {}) comme des paramètres.
 
 Doc en ligne : http://symfony.com/doc/current/routing.html
