@@ -45,6 +45,7 @@ Syntaxe :
         database_password:  password
 
 Données référencées dans les fichiers de configuration : 
+
 *PHP* : app/config/config.php
 
     $configuration->loadFromExtension('doctrine', array(
