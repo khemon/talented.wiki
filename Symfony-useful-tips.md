@@ -35,4 +35,11 @@ Doc en ligne : http://symfony.com/doc/current/controller.html
 
 # Databases / ORM Doctrine
 
+Configuration de la connexion a la base de données dans le fichier *app/config/parameters.yml*
+Syntaxe :
+    parameters:
+        database_host:      localhost
+        database_name:      test_project
+        database_user:      root
+        database_password:  password
 Doc en ligne : https://symfony.com/doc/current/doctrine.html
