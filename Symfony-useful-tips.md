@@ -44,4 +44,27 @@ Syntaxe :
         database_user:      root
         database_password:  password
 
+Données référencées dans les fichiers de configuration : 
+*PHP* : app/config/config.php
+
+    $configuration->loadFromExtension('doctrine', array(
+        'dbal' => array(
+            'driver'   => 'pdo_mysql',
+            'host'     => '%database_host%',
+            'dbname'   => '%database_name%',
+            'user'     => '%database_user%',
+            'password' => '%database_password%',
+        ),
+    ));
+
+*YAML* : app/config/config.yml
+
+    doctrine:
+        dbal:
+            driver:   pdo_mysql
+            host:     '%database_host%'
+            dbname:   '%database_name%'
+            user:     '%database_user%'
+            password: '%database_password%'
+
 Doc en ligne : https://symfony.com/doc/current/doctrine.html
