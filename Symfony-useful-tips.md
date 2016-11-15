@@ -25,7 +25,7 @@ L'objet *Response* permet de configurer le type de données retournées par l'ac
 
 Il est possible d'accéder a des objets appellés *Services* depuis les controllers. Ces *Services* permettent d'effectuer de nombreuses actions simplement (envois de mails, configuration de templates, ORM, etc...). La syntaxe a utiliser pour instancier les services est la suivante : 
 
-    $templating = $this->get('templating');
+    $mailer = $this->get('mailer');
 
 Depuis Unix, dans le répertoire du projet, la liste des services disponible s'obtient via la commande suivante 
     
